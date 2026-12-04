@@ -49,24 +49,6 @@
 | [Bank2Excel](https://github.com/TheMayankRanga/Bank2Excel) | Convert bank statements into Excel spreadsheets | Python |
 | [LeetCode-Cpp](https://github.com/TheMayankRanga/LeetCode-Cpp) | Curated C++ solutions for coding problems | C++ |
 
-## GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TheMayankRanga&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=TheMayankRanga&show_icons=true&theme=default&hide_border=true&rank_icon=github">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheMayankRanga&show_icons=true&hide_border=true" alt="GitHub statistics" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMayankRanga&layout=compact&theme=github_dark&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMayankRanga&layout=compact&theme=default&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMayankRanga&layout=compact&hide_border=true" alt="Top languages" />
-</picture>
-
-</div>
-
 ## Connect
 
 <div align="center">
