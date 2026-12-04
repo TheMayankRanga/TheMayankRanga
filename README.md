@@ -37,6 +37,6 @@ I build practical web tools and strengthen my computer-science fundamentals thro
 
 <div align="center">
 
-![Mayank's GitHub stats](https://github-stats.vercel.app/api?username=TheMayankRanga&show_icons=true&theme=transparent)
+![Mayank's GitHub stats](https://github-readme-stats.vercel.app/api?username=TheMayankRanga&show_icons=true&theme=transparent)
 
 </div>
